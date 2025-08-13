@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form-page-styling.css">
+    <title>HTML Form Practice</title>
+</head>
+<body>
+    <main>
+        <!--Learning how to add comments.-->
+        
+        <form action="results.html" method="GET" class="form">
+            <div>
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="Vash" required>
+            </div>
+                <br>
+            <div>
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="The Stampede" required>
+            </div>
+                <br>
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div>
+                <p>Would you like to subscribe to our monthly newsletter?</p>
+                <label for="Yes">Yes</label>
+                <input type="radio" name="subscribe" id="Yes" value="Yes" required>
+                <label for="No">No</label>
+                <input type="radio" name="subscribe" id="No" value="No" required>
+            </div>
+                <br>
+            <div>
+                <input type="submit">
+                <input type="reset">
+            </div>
+        </form>
+
+    </main>
+</body>
+</html>

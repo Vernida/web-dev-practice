@@ -1,0 +1,15 @@
+
+/* 
+Experimenting with styles being applied to the form elements
+*/
+
+.form {
+    display: inline-block;
+    font-size: 1rem;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: lightskyblue;
+    margin: 10px;
+    padding: 10px;
+    border-color: black;
+    border-style: inset;
+}
